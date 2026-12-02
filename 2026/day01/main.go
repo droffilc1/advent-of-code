@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"sort"
 
-	"github.com/droffilc1/advent-of-code/2026/day01/internal/aoc"
+	"github.com/droffilc1/advent-of-code/internal/aoc"
 )
 
 //go:embed input.txt
